@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, viewport-fit=cover"
+  />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="format-detection" content="telephone=no" />
+  <title>Diamond Ledger — Профиль</title>
+  <link rel="stylesheet" href="profile.css" />
+</head>
+<body>
+  <div class="profile-app">
+    <header class="profile-topbar">
+      <button class="top-icon-btn" id="backBtn" aria-label="Назад">‹</button>
+      <h1>Профиль</h1>
+      <div class="messenger-logo-mini">
+        <img src="logo.png" alt="Diamond Ledger" />
+      </div>
+    </header>
+
+    <main class="profile-content">
+      <section class="profile-hero">
+        <div class="avatar-wrap">
+          <div class="profile-avatar" id="profileAvatar"></div>
+          <label class="avatar-add-btn" for="avatarInput">+</label>
+          <input type="file" id="avatarInput" accept="image/*" hidden />
+        </div>
+
+        <div class="profile-main-info">
+          <div class="profile-row">
+            <span class="profile-label">Имя пользователя</span>
+            <strong id="profileName">Пользователь</strong>
+          </div>
+
+          <div class="profile-row">
+            <span class="profile-label">Почта</span>
+            <strong id="profileEmail">email@example.com</strong>
+          </div>
+        </div>
+      </section>
+
+      <div class="profile-upload-wrap" id="profileUploadWrap">
+        <span class="profile-upload-text" id="profileUploadText">Загрузка фото...</span>
+        <div class="profile-upload-bar">
+          <div class="profile-upload-fill" id="profileUploadFill"></div>
+        </div>
+      </div>
+
+      <section class="profile-date-card">
+        <span class="profile-label">Дата регистрации</span>
+        <strong id="profileCreatedAt">—</strong>
+      </section>
+
+      <button class="logout-main-btn" id="logoutBtn">ВЫХОД</button>
+    </main>
+
+    <div class="confirm-overlay" id="confirmOverlay">
+      <div class="confirm-box">
+        <p>Уверены, что хотите выйти с аккаунта?</p>
+        <div class="confirm-actions">
+          <button class="confirm-yes" id="confirmYes">Да</button>
+          <button class="confirm-no" id="confirmNo">Нет</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+  <script src="supabase-config.js"></script>
+  <script src="common.js"></script>
+  <script src="profile.js"></script>
+</body>
+</html>
